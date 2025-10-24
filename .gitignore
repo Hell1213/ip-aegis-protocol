@@ -54,3 +54,8 @@ venv.bak/
 # Temporary
 tmp/
 temp/
+node_modules/
+apps/frontend/node_modules/
+apps/contracts/lib/
+apps/contracts/cache/
+apps/contracts/out/
